@@ -5,7 +5,7 @@
 <h1 align="center">記帳小幫手<br><sub>Money Manager</sub></h1>
 
 <p align="center">
-  一個簡單的 Android 記帳 App，一個月一個月地記下花了多少、賺了多少！<br>
+  簡單的 Android 記帳 App，按月記錄收入和支出！<br>
   <a href="https://play.google.com/store/apps/details?id=com.andrewchang.moneymanager"><b>到 Google Play 下載</b></a>
 </p>
 
@@ -24,26 +24,26 @@
   <img src="docs/images/chart.png" width="23%" alt="依分類畫出的支出圓餅圖">
 </p>
 
-## 可以做什麼
+## 功能
 
-- **記一筆支出或收入**：選好分類、輸入金額就完成了。支出有 30 種分類、收入有 11 種，每一種都有自己的小圖示。
-- **一眼看完這個月**：收入、支出和結餘放在最上面，下面列出每一筆。
-- **看看錢都花去哪了**：圓餅圖會把這個月的支出依分類切好。
-- **跳到任何一個月**，記錯的也可以直接刪掉。
+- **記帳**：選分類、輸入金額即可。支出有 30 種分類、收入有 11 種，各有圖示。
+- **每月總覽**：收入、支出、結餘，以及每一筆明細。
+- **支出分析**：依分類顯示當月支出的圓餅圖。
+- **切換月份**：可查看任一年月，也能刪除記錯的項目。
 
-紀錄都存在手機裡，不用註冊帳號。介面是繁體中文。
+資料存在手機中，不需註冊帳號。介面為繁體中文。
 
-## 用到的東西
+## 使用技術
 
-| 部分 | 使用 |
+| 項目 | 技術 |
 |---|---|
 | 語言 | Kotlin |
 | 圖表 | [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) |
 | 儲存 | `SharedPreferences` 搭配 [Gson](https://github.com/google/gson) |
 | 分析 | Firebase Analytics |
 
-## 關於這個 repo
+## 關於此 repo
 
-這裡放的是 App 的原始碼：`java/` 裡的 Kotlin 類別，以及 `res/` 裡的版面、圖示和字串，也就是 Android Studio 專案中 `app/src/main` 的內容。Gradle 的建置檔沒有放進來。
+此 repo 是 App 的原始碼，對應 Android Studio 專案的 `app/src/main`：`java/` 為 Kotlin 程式，`res/` 為版面、圖示和字串。不含 Gradle 建置檔。
 
-App 目前還在 Google Play 上，最後一次更新是 2020 年 6 月。
+App 仍在 Google Play 上架，最後更新於 2020 年 6 月。
