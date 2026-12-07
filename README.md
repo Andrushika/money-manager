@@ -5,9 +5,11 @@
 <h1 align="center">Money Manager<br><sub>記帳小幫手</sub></h1>
 
 <p align="center">
-  A simple Android app for keeping track of what you spend and earn, month by month.<br>
+  A simple Android app for keeping track of what you spend and earn, month by month!<br>
   <a href="https://play.google.com/store/apps/details?id=com.andrewchang.moneymanager"><b>Get it on Google Play</b></a>
 </p>
+
+<p align="center"><b>English</b> · <a href="README.zh-TW.md">繁體中文</a></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android-app-3ddc84?logo=android&logoColor=white" alt="Android app">
